@@ -15,7 +15,8 @@ class Settings(BaseSettings):
     max_pages_per_pdf: int = 50
     chunk_size: int = 800
     chunk_overlap: int = 150
-    similarity_threshold: float = 0.45
+    # Should be tuned per embedding model
+    similarity_threshold: float = 0.55
 
     model_config = SettingsConfigDict(env_file=".env", extra="ignore")
 
